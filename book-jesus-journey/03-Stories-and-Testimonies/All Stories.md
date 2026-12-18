@@ -18,7 +18,7 @@ Use the [[Templates/Story Template|Story Template]] for each new story.
 
 | Story | Chapter Link | Theme | Status |
 |---|---|---|---|
-| | | | |
+| [[Sonho - Demonios Devolvendo o que e Nosso\|Sonho — Demônios Devolvendo (17/12/2026)]] | [[Chapter 12 - Miracles in the Mundane]] | Provisão, Restituição | Captura bruta |
 
 ---
 
